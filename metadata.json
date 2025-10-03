@@ -1,0 +1,8 @@
+{
+  "name": "Copy of  Aura Chat Alpha",
+  "description": "A sleek, Telegram-like chat interface powered by the Gemini API. Engage in intelligent and seamless conversations with Aura, your friendly AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
